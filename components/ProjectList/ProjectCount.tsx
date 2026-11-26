@@ -8,10 +8,9 @@ const ProjectCount: ProjectCardProps[] = [
       "Void UI — creates polished, animated interfaces from simple prompts, turning your ideas into interactive experiences with ready-to-use components and smooth motion.",
     image: "/Project5.png",
     tags: ["Nextjs", "Gemini", "Motion", "React Router", "Tailwind CSS", "Nodejs", "Express", "MongoDb"],
-    liveLink: "https://voidui-temp.vercel.app/",
+    liveLink: "https://voidui.space",
     gitHubLink: "https://github.com/holyarsenic/Void-AI",
     isLive: true,
-    isBuilding: false
   },
   {
     name: "Shuriken",
@@ -35,6 +34,18 @@ const ProjectCount: ProjectCardProps[] = [
     gitHubLink: "https://github.com/holyarsenic/Road-City",
     isLive: true,
   },
+  {
+    name: "Snoopy",
+    title: "AI-Powered Messaging Assistant",
+    description:
+      "An AI-powered chatbot that makes social conversations effortless with smart replies, context awareness, personalized tones, and automated messaging assistance.",
+    image: "/Thumbnail.png",
+    tags: ["TypeScript", "Node.js", "AI", "Chatbot"],
+    liveLink: "",
+    gitHubLink: "https://github.com/holyarsenic/Snoopy",
+    isLive: false,
+    isBuilding: true
+  },
    {
     name: "Kanban-Board",
     title: "Kanban Board App",
@@ -44,17 +55,6 @@ const ProjectCount: ProjectCardProps[] = [
     tags: ["HTML", "CSS", "JavaScript"],
     liveLink: "https://holyarsenic.github.io/Kanban-Board/",
     gitHubLink: "https://github.com/holyarsenic/Kanban-Board",
-    isLive: true,
-  },
-  {
-    name: "Pizza-Shop",
-    title: "Pizza Shop Website",
-    description:
-      "A fully responsive pizza shop site with GSAP animations, a custom cursor effect, responsive navigation, and a login popup.",
-    image: "/Project1.png",
-    tags: ["HTML", "CSS", "JavaScript", "GSAP"],
-    liveLink: "https://holyarsenic.github.io/Pizza-Shop/", 
-    gitHubLink: "https://github.com/holyarsenic/Pizza-Shop",
     isLive: true,
   },
 ];
