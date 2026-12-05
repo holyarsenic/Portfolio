@@ -26,7 +26,7 @@ const Quote = () => {
 
         <div className="mt-2 flex items-center justify-end gap-3">
           <span className="h-px w-8 bg-blue-300 dark:bg-blue-300/50" />
-          <span className="text-sm uppercase tracking-[0.25em] text-blue-400 dark:text-blue-300/50">
+          <span className="text-sm uppercase tracking-[0.25em] text-blue-400 dark:text-blue-300">
             {quote.author}
           </span>
         </div>
