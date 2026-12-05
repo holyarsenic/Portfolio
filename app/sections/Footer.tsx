@@ -1,23 +1,28 @@
 "use client";
 
-import { motion } from "motion/react";
+import Image from "next/image";
 
 const Footer = () => {
   return (
-    <motion.footer 
-    className="text-foreground/90 relative flex w-full flex-col items-center justify-center text-center text-base font-name"
-    initial={{ opacity: 0, y: 10 }}
-    whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true, amount: 0.1 }}
-    transition={{ duration: 0.7, ease: "easeOut"}}>
-      <div className="w-full px-6 md:px-10 pt-4 pb-10 flex justify-between gap-10">
+    <footer className="relative w-full overflow-hidden text-center text-base font-name px-6 pt-4">
+      <Image
+        src="/Footer.png"
+        alt="Ocean waves background"
+        width={1920}
+        height={1080}
+        className="w-full h-auto block opacity-85 dark:opacity-60 pointer-events-none select-none"
+      />
+
+      <div className="absolute inset-0 bg-linear-to-t from-blue-50/80 via-transparent to-transparent dark:from-black/80 dark:via-transparent dark:to-transparent pointer-events-none" />
+
+      <div className="absolute bottom-0 inset-x-0 z-10 flex w-full items-center justify-between gap-10 px-6 md:px-10 pt-4 pb-8">
         <h2>@Holyarsenic</h2>
         <p className="text-sm md:text-base text-foreground/90">
           &copy; {new Date().getFullYear()} Rohan Kamat
         </p>
       </div>
-    </motion.footer>
-  )
-}
+    </footer>
+  );
+};
 
-export default Footer
+export default Footer;
