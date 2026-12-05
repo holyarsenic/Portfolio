@@ -89,7 +89,7 @@ const Navbar = () => {
             <AnimatedThemeToggler
               theme={resolvedTheme === "dark" ? "dark" : "light"}
               onThemeChange={(newTheme) => setTheme(newTheme)}
-              className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full p-2 transition-colors hover:bg-blue-300/50"/>
+              className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full p-2 transition-colors hover:bg-blue-300 hover:text-black"/>
 
             <button
               type="button"

@@ -69,8 +69,6 @@ export default async function Home() {
         <Container>
           <Footer />
         </Container>
-
-        <div className=" w-full h-20 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
     </div>
   );
 }

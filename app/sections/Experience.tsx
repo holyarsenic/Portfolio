@@ -64,11 +64,11 @@ const Experience = ({ prs, totalContributions }: ExperienceProps) => {
         <button
           type="button"
           onClick={() => setExpanded((prev) => !prev)}
-          className="flex w-full items-start justify-between gap-4 text-left cursor-pointer"
+          className="flex flex-col md:flex-row w-full items-start justify-between gap-4 text-left cursor-pointer"
         >
           <div className="flex items-center gap-3.5">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-black/30 dark:border-white/35">
-              <FaGithub className="text-xl text-foreground" />
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-black/30 dark:border-white/35 bg-foreground">
+              <FaGithub className="text-4xl text-background" />
             </div>
             <div>
               <h3 className="text-base md:text-lg font-bold text-foreground">
@@ -80,8 +80,8 @@ const Experience = ({ prs, totalContributions }: ExperienceProps) => {
             </div>
           </div>
 
-          <div className="flex items-center gap-3 shrink-0">
-            <div className="text-right">
+          <div className="flex w-full md:w-auto items-center justify-between md:justify-end gap-3 shrink-0">
+            <div className="flex w-full md:w-auto items-center md:items-end justify-between flex-row md:flex-col gap-1 md:gap-0 text-left md:text-right">
               <p className="text-sm md:text-base font-semibold text-foreground">
                 Oct 2026 – Present
               </p>
@@ -91,7 +91,7 @@ const Experience = ({ prs, totalContributions }: ExperienceProps) => {
             </div>
             <ChevronUp
               size={16}
-              className={`text-gray-400 transition-transform duration-200 ${
+              className={`shrink-0 text-gray-400 transition-transform duration-200 ${
                 expanded ? "rotate-0" : "rotate-180"
               }`}
             />

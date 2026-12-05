@@ -5,18 +5,16 @@ import { motion } from "motion/react";
 const Footer = () => {
   return (
     <motion.footer 
-    className="text-foreground/90 relative flex w-full flex-col items-center justify-center pt-10 md:pt-20 pb-0 text-center text-base font-name"
+    className="text-foreground/90 relative flex w-full flex-col items-center justify-center text-center text-base font-name"
     initial={{ opacity: 0, y: 10 }}
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true, amount: 0.1 }}
     transition={{ duration: 0.7, ease: "easeOut"}}>
-      <div className="text-sm md:text-base mb-10 md:mb-20">
-        <p className="mb-0 md:mb-2">
-          Designed & Developed by{" "}
-          <span className=" font-medium text-blue-400 dark:text-blue-300">Rohan</span>
+      <div className="w-full px-6 md:px-10 pt-4 pb-10 flex justify-between gap-10">
+        <h2>@Holyarsenic</h2>
+        <p className="text-sm md:text-base text-foreground/90">
+          &copy; {new Date().getFullYear()} Rohan Kamat
         </p>
-        <p>&copy; 2026 All rights reserved.</p>
-        
       </div>
     </motion.footer>
   )
