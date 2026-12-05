@@ -63,7 +63,7 @@ const GithubGraph = () => {
       viewport={{ once: true, amount: 0.1 }}
       transition={{ duration: 0.7, ease: "easeOut" }}>
 
-      <div className="w-full text-xl md:text-2xl font-bold text-blue-300">
+      <div className="w-full text-xl md:text-2xl font-bold text-blue-400 dark:text-blue-300">
         GitHub Activity
       </div>
 

@@ -39,7 +39,7 @@ const Contact = () => {
     viewport={{ once: true, amount: 0.1 }}
     transition={{ duration: 0.7, ease: "easeOut"}}>
       
-      <h2 className="w-full text-2xl md:text-3xl font-bold text-blue-300">Contact</h2>
+      <h2 className="w-full text-2xl md:text-3xl font-bold text-blue-400 dark:text-blue-300">Contact</h2>
       <div className="flex justify-between gap-2 w-full pt-4 pb-8 px-2 md:px-0">
 
         {contactItems.map((item, index) => (

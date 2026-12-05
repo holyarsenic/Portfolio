@@ -158,7 +158,7 @@ const TechStack = () => {
     viewport={{ once: true, amount: 0.1 }}
     transition={{ duration: 0.7, ease: "easeOut"}}>
       <div className="relative w-full flex justify-between items-center mb-10">
-        <h2 className="text-2xl md:text-3xl font-bold text-blue-300">
+        <h2 className="text-2xl md:text-3xl font-bold text-blue-400 dark:text-blue-300">
           Tech Stack
         </h2>
 
