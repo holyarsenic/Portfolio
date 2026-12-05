@@ -93,8 +93,8 @@ export function CornerButton({
           align-items: center;
           gap: 0.5rem;
           padding: 0.5rem 1rem;
-          border: 2px solid #6B7280;
-          color: #6B7280;
+          border: 2px solid #111111;
+          color: #111111;
           font-family: var(--font-name);
           font-size: 1rem;
           font-weight: 500;
@@ -106,6 +106,12 @@ export function CornerButton({
             box-shadow 0.2s ease-in-out,
             border-radius 0.3s ease-in-out;
         }
+
+        .dark .corner-btn {
+          border-color: #ffffff;
+          color: #ffffff;
+        }
+
         .corner-btn:hover {
           transform: scale(1.05);
           color: var(--accent);

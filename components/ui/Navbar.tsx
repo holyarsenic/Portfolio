@@ -29,8 +29,14 @@ const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 z-50 w-full border-y border-black/10 border-dashed dark:border-white/10">
-      <nav className="mx-auto flex w-full items-center justify-between rounded-xl px-4 py-4 backdrop-blur-xs md:max-w-4xl md:px-8 md:py-2">
+    <header className="fixed top-0 left-0 z-50 w-full border-y border-black border-dashed dark:border-white/40">
+      <nav className="relative mx-auto flex w-full max-w-4xl items-center justify-between px-4 py-4 backdrop-blur-xs sm:px-6 md:px-8 md:py-2">
+        <div
+          className="pointer-events-none absolute right-2 sm:right-4 md:right-6 top-0 h-full border-l border-dashed border-black dark:border-white/40"
+        />
+        <div
+          className="pointer-events-none absolute left-2 sm:left-4 md:left-6 top-0 h-full border-r border-dashed border-black dark:border-white/40"
+        />
 
         <Link href="/" className="group flex items-center gap-2">
           <div className="relative h-10 w-10 overflow-hidden rounded-xl">

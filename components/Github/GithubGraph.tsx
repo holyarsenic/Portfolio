@@ -56,7 +56,7 @@ const GithubGraph = () => {
 
   return (
     <motion.div
-      className="relative flex flex-col w-full justify-center items-center gap-4 border border-foreground/20 rounded-2xl p-5 mt-4"
+      className="relative flex flex-col w-full justify-center items-center gap-4 border-2 border-foreground/40 rounded-2xl p-5 mt-4"
       onMouseLeave={() => setHovered(null)}
       initial={{ opacity: 0, y: 10 }}
       whileInView={{ opacity: 1, y: 0 }}

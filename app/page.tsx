@@ -19,43 +19,43 @@ export default function Home() {
           <Intro />
         </Container>
 
-        <div className=" w-full h-6 bg-gray-700/10 border-y border-black dark:border-white border-dashed opacity-20" />
+        <div className="w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
 
         <Container>
           <Contact />
         </Container>
 
-       <div className=" w-full h-6 bg-gray-700/10 border-y border-black dark:border-white border-dashed opacity-20" />
+       <div className="w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
 
         <Container>
           <Projects />
         </Container>
 
-        <div className=" w-full h-6 bg-gray-700/10 border-y border-black dark:border-white border-dashed opacity-20" />
+        <div className="w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
 
         <Container>
           <TechStack />
         </Container>
 
-        <div className=" w-full h-6 bg-gray-700/10 border-y border-black dark:border-white border-dashed opacity-20" />
+        <div className=" w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
 
         <Container>
           <FooterContactSection />
         </Container>
 
-        <div className=" w-full h-6 bg-gray-700/10 border-y border-black dark:border-white border-dashed opacity-20" />
+        <div className=" w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
 
         <Container>
           <Quote />
         </Container>
 
-        <div className=" w-full h-6 bg-gray-700/10 border-y border-black dark:border-white border-dashed opacity-20" />
+        <div className=" w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
 
         <Container>
           <Footer />
         </Container>
 
-        <div className=" w-full h-20 bg-gray-700/10 border-y border-black dark:border-white border-dashed opacity-20" />
+        <div className=" w-full h-20 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
     </div>
   );
 }

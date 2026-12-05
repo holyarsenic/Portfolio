@@ -12,8 +12,8 @@ const Intro = () => {
   return (
     <motion.section 
     className="relative w-full overflow-hidden px-6 md:px-10 pt-20 pb-4"
-    initial={{ opacity: 0, y: 10 }}
-    whileInView={{ opacity: 1, y: 0 }}
+    initial={{ opacity: 0 }}
+    whileInView={{ opacity: 1 }}
     viewport={{ once: true, amount: 0.1 }}
     transition={{ duration: 0.7, ease: "easeOut"}}>
 
@@ -80,7 +80,7 @@ const Intro = () => {
           </div>
 
         </div>
-        <p className="mt-4 w-full text-base md:text-lg leading-relaxed md:leading-8 text-gray-800 dark:text-gray-300 text-justify">
+        <p className="mt-4 w-full text-base md:text-lg leading-relaxed md:leading-8 text-gray-800 dark:text-gray-100 text-justify">
           I&apos;m Rohan, a 2nd-year student and Full-Stack Developer who likes
           building things from scratch and seeing an idea slowly turn into something
           real. I work across the stack, from{" "}

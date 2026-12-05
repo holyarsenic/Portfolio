@@ -22,7 +22,7 @@ const Projects = () => {
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}>
 
-        <p className="text-base md:text-lg font-bold text-gray-500 font-bitcount">
+        <p className="text-base md:text-lg font-bold text-gray-300 font-bitcount">
           Featured
         </p>
 
@@ -30,7 +30,7 @@ const Projects = () => {
           href="https://github.com/holyarsenic"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-1 group text-sm md:text-base font-bold text-gray-500 cursor-pointer">
+          className="flex items-center gap-1 group text-sm md:text-base font-bold text-gray-300 cursor-pointer">
           View all on Github
           <ArrowUpRight
             size={12}

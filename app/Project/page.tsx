@@ -13,7 +13,7 @@ const Projects = () => {
           
           <Link
             href="/#home"
-            className="flex items-center gap-1 group text-sm font-semibold text-gray-400 transition-all hover:bg-blue-400/10 hover:text-blue-300"
+            className="flex items-center gap-1 group text-sm font-semibold text-gray-300 transition-all hover:bg-blue-400/10 hover:text-blue-300"
           >
             <FaArrowLeftLong className="text-sm transition-transform duration-300 group-hover:-translate-x-1" />
             <span>Home</span>
@@ -23,7 +23,7 @@ const Projects = () => {
             href="https://github.com/holyarsenic"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1 group text-sm md:text-base font-bold text-gray-500 cursor-pointer"
+            className="flex items-center gap-1 group text-sm md:text-base font-bold text-gray-300 cursor-pointer"
           >
             View all on Github
             <ArrowUpRight
