@@ -93,8 +93,8 @@ export function CornerButton({
           align-items: center;
           gap: 0.5rem;
           padding: 0.5rem 1rem;
-          border: 2px solid #111111;
-          color: #111111;
+          border: 1px solid color-mix(in oklch, var(--foreground) 90%, transparent);
+          color: color-mix(in oklch, var(--foreground) 90%, transparent);
           font-family: var(--font-name);
           font-size: 1rem;
           font-weight: 500;
@@ -102,20 +102,21 @@ export function CornerButton({
           cursor: pointer;
           transition:
             background-color 0.2s ease-in-out,
+            color 0.2s ease-in-out,
+            border-color 0.2s ease-in-out,
             transform 0.2s ease-in-out,
             box-shadow 0.2s ease-in-out,
             border-radius 0.3s ease-in-out;
         }
 
-        .dark .corner-btn {
-          border-color: #ffffff;
-          color: #ffffff;
-        }
-
         .corner-btn:hover {
           transform: scale(1.05);
-          color: var(--accent);
-          border: 2px solid var(--accent);
+          background-color: var(--accent);
+          border-color: var(--accent);
+          color: #ffffff;
+        }
+        .dark .corner-btn:hover {
+          color: #000000;
         }
         .corner-btn:active {
           background-color: var(--accent);

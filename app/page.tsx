@@ -2,13 +2,22 @@ import Intro from "./sections/Intro";
 import Contact from "./sections/Contact";
 import Container from "@/components/containers"
 import Projects from "./sections/Projects"
+import Experience from "./sections/Experience";
 import TechStack from "./sections/TechStack";
 import FooterContactSection from "./sections/Connect";
 import Quote from "./sections/Quote";
 import Footer from "./sections/Footer";
 import Navbar from "@/components/ui/Navbar";
+import {
+  getOrgPullRequests,
+  getTotalContributions,
+} from "@/components/Github/github";
 
-export default function Home() {
+export default async function Home() {
+  const [prs, totalContributions] = await Promise.all([
+    getOrgPullRequests(),
+    getTotalContributions(),
+  ]);
   return (
     <div className="relative flex min-h-dvh justify-center overflow-hidden flex-col">
         
@@ -25,7 +34,13 @@ export default function Home() {
           <Contact />
         </Container>
 
-       <div className="w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
+        <div className="w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
+
+        <Container>
+          <Experience prs={prs} totalContributions={totalContributions} />
+        </Container>
+
+        <div className="w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
 
         <Container>
           <Projects />
