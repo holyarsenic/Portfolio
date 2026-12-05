@@ -27,7 +27,7 @@ const contactItems = [
   {
     icon: <GrDocumentText />,
     text: "Resume",
-    url: "https://docs.google.com/document/d/1quo9FFRrKwspShgOAD7f9eaLSvk-xmnu/edit?usp=sharing&ouid=116198069867170641290&rtpof=true&sd=true",
+    url: "https://docs.google.com/document/d/1hQSUhnqf73h3YUt0tmuuhuZhJH08YVwI/edit?usp=sharing&ouid=116198069867170641290&rtpof=true&sd=true",
   },
 ];
 
