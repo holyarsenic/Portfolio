@@ -46,16 +46,17 @@ const ProjectCount: ProjectCardProps[] = [
     isLive: false,
     isBuilding: true
   },
-   {
-    name: "Kanban-Board",
-    title: "Kanban Board App",
+  {
+    name: "AniStix",
+    title: "AniStix — Anime Sticker Library",
     description:
-      "A drag-and-drop Kanban board for organizing tasks across columns.",
-    image: "/Project2.png",
-    tags: ["HTML", "CSS", "JavaScript"],
-    liveLink: "https://holyarsenic.github.io/Kanban-Board/",
-    gitHubLink: "https://github.com/holyarsenic/Kanban-Board",
-    isLive: true,
+      "An open-source anime sticker npm Package library featuring customizable React components, interactive previews, and SVG exports for modern web interfaces.",
+    image: "/Thumbnail.png",
+    tags: ["Next.js", "React", "TypeScript", "SVG"],
+    liveLink: "",
+    gitHubLink: "https://github.com/holyarsenic/AniStix",
+    isLive: false,
+    isBuilding: true
   },
 ];
 
