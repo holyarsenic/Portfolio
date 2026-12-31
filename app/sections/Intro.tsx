@@ -7,6 +7,7 @@ import Banner from "@/public/banner.png";
 import { motion } from "motion/react"
 import { FlipWords } from "@/components/ui/flip-words";
 import { Meteors } from "@/components/ui/meteors";
+import { NahLarp } from "anistix";
 
 const Intro = () => {
   return (
@@ -14,8 +15,8 @@ const Intro = () => {
     className="relative w-full overflow-hidden px-6 md:px-10 pt-20 pb-4"
     initial={{ opacity: 0 }}
     whileInView={{ opacity: 1 }}
-    viewport={{ once: true, amount: 0.1 }}
-    transition={{ duration: 0.7, ease: "easeOut"}}>
+    viewport={{ once: true, amount: 0.05 }}
+    transition={{ duration: 0.25, ease: "easeOut"}}>
 
       <div className="relative h-full md:h-60 w-full overflow-hidden">
       
@@ -42,7 +43,19 @@ const Intro = () => {
 
         <div className="flex flex-col md:flex-row items-center md:items-end gap-5 px-8">
 
-          <div className="rounded-full border-4 border-blue-300 p-1">
+          <div className="relative rounded-full border-4 border-blue-300 p-1">
+            <motion.div
+              whileHover={{ scale: 1.15, rotate: 6, y: -4 }}
+              whileTap={{ scale: 0.95 }}
+              transition={{ type: "spring", stiffness: 300, damping: 15 }}
+              className="absolute -top-8 -right-12 z-10 cursor-pointer select-none md:-top-10 md:-right-14"
+            >
+              <NahLarp
+                size={64}
+                aria-hidden="true"
+                className="drop-shadow-md md:h-20 md:w-20"
+              />
+            </motion.div>
             <Image
               src={ProfileLite}
               alt="Rohan Kamat"
@@ -81,22 +94,24 @@ const Intro = () => {
 
         </div>
         <p className="mt-4 w-full text-base md:text-lg leading-relaxed md:leading-8 text-gray-800 dark:text-gray-100 text-justify">
-          I&apos;m Rohan, a 2nd-year student and Full-Stack Developer who likes
-          building things from scratch and seeing an idea slowly turn into something
-          real. I work across the stack, from{" "}
+          What&apos;s good, I&apos;m Rohan, a 2nd-year CS student who spends way
+          too much time building things on the web. I work with{" "}
           <span className="text-blue-400 dark:text-blue-300 font-medium">
             React and Next.js
           </span>{" "}
-          on the frontend to{" "}
+          on the frontend and{" "}
           <span className="text-blue-400 dark:text-blue-300 font-medium">
             Node.js, Express, and MongoDB
           </span>{" "}
-          on the backend.
+          on the backend, mostly chasing whatever idea sounds fun enough to
+          actually build out.
           <br />
           <br />
-          Most of my time goes into experimenting, building projects, and learning
-          along the way. I like keeping things simple, trying new ideas, and turning
-          random thoughts into something that actually works.
+          Lately I&apos;ve been deep into open source with orgs like AOSSIE and
+          RocketChat, shipping my own UI packages like AniStix, and messing
+          around with clean animations and retro pixel vibes. Still learning new
+          stuff every week, breaking a few things on the way, and trying to make
+          the web feel a little less boring.
         </p>
       </div>
     </motion.section>

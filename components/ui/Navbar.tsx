@@ -9,6 +9,7 @@ import Image from "next/image";
 import Profile from "@/public/profile.jpg";
 import ProfileLite from "@/public/Profile-lite.png";
 import { motion, AnimatePresence } from "motion/react";
+import { ScarletCross } from "anistix";
 
 const AnimatedThemeToggler = dynamic(
   () =>
@@ -60,6 +61,11 @@ const Navbar = () => {
           <h4 className="font-name text-sm md:text-lg">
             Holyarsenic
           </h4>
+          <ScarletCross
+            size={28}
+            aria-hidden="true"
+            className="transition-transform duration-200 group-hover:rotate-12"
+          />
         </Link>
 
         <div className="flex items-center gap-5">

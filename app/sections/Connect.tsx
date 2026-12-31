@@ -34,8 +34,8 @@ const connect = () => {
     className="relative w-full overflow-hidden px-6 md:px-10 py-10"
     initial={{ opacity: 0, y: 10 }}
     whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true, amount: 0.1 }}
-    transition={{ duration: 0.7, ease: "easeOut"}}>
+    viewport={{ once: true, amount: 0.05 }}
+    transition={{ duration: 0.25, ease: "easeOut"}}>
       <h2 className="w-full text-2xl md:text-3xl font-bold text-blue-400 dark:text-blue-300 mb-10">Work with me</h2>  
         
         <div className="w-full pt-4 px-0 md:px-4">

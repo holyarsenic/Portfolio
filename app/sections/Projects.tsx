@@ -13,14 +13,14 @@ const Projects = () => {
       className="relative w-full overflow-hidden px-6 md:px-10 py-10"
       initial={{ opacity: 0, y: 10 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.1 }}
-      transition={{ duration: 0.7, ease: "easeOut" }}>
+      viewport={{ once: true, amount: 0.05 }}
+      transition={{ duration: 0.25, ease: "easeOut" }}>
       <motion.div
         className="w-full flex justify-between"
         initial={{ opacity: 0, y: 10 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        transition={{ duration: 0.5 }}>
+        transition={{ duration: 0.2 }}>
 
         <p className="text-base md:text-lg font-bold text-black/60 dark:text-gray-300 font-bitcount">
           Featured
@@ -44,7 +44,7 @@ const Projects = () => {
         initial={{ opacity: 0, y: 10 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        transition={{ duration: 0.5, delay: 0.15 }}>
+        transition={{ duration: 0.2, delay: 0.05 }}>
         Projects
       </motion.h2>
 
@@ -55,10 +55,10 @@ const Projects = () => {
             className="mb-4 break-inside-avoid"
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.1 }}
+            viewport={{ once: true, amount: 0.05 }}
             transition={{
-              duration: 0.6,
-              delay: i * 0.15,
+              duration: 0.25,
+              delay: i * 0.04,
               ease: "easeOut",
             }}>
             <ProjectCard {...project} />
@@ -71,7 +71,7 @@ const Projects = () => {
         initial={{ opacity: 0, y: 10 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        transition={{ duration: 0.5 }}>
+        transition={{ duration: 0.2 }}>
         <Link href="/Project">
           <Button className="bg-transparent hover:bg-transparent text-base md:text-lg text-blue-400 dark:text-blue-300 font-name">
             View all Project
