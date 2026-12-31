@@ -24,9 +24,10 @@ export default async function Home() {
         <Navbar />
 
         <div className="fixed bottom-0 left-0 w-full h-10 bg-linear-to-t z-50 from-blue-100/90 dark:from-black/80 to-transparent pointer-events-none"/>
-        <Container>
-          <Intro />
-        </Container>
+        <main className="flex-1">
+          <Container>
+            <Intro />
+          </Container>
 
         <div className="w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
 
@@ -60,9 +61,10 @@ export default async function Home() {
 
         <div className=" w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
 
-        <Container>
-          <Quote />
-        </Container>
+          <Container>
+            <Quote />
+          </Container>
+        </main>
 
         <div className=" w-full h-6 bg-gray-700/10 dark:bg-transparent border-y border-black dark:border-white/40 border-dashed" />
 

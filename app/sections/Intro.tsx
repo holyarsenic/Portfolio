@@ -30,7 +30,7 @@ const Intro = () => {
         
         <Image
           src={Banner}
-          alt="Banner"
+          alt="Rohan Kamat portfolio banner"
           loading="eager"
           className="z-10 w-full h-full object-cover"
         />
@@ -45,7 +45,7 @@ const Intro = () => {
           <div className="rounded-full border-4 border-blue-300 p-1">
             <Image
               src={ProfileLite}
-              alt="Profile"
+              alt="Rohan Kamat"
               width={120}
               height={120}
               priority
@@ -55,7 +55,7 @@ const Intro = () => {
 
             <Image
               src={Profile}
-              alt="Profile"
+              alt="Rohan Kamat"
               width={120}
               height={120}
               priority

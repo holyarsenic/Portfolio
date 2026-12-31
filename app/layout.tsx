@@ -27,19 +27,23 @@ const adventPro = Advent_Pro({
   variable: "--font-advent-pro",
 });
 
+const siteUrl = "https://holyarsenic.vercel.app";
+const siteDescription =
+  "Portfolio of Rohan Kamat (holyarsenic) — Full Stack Developer building scalable web applications with Next.js, React, TypeScript, Node.js, and MongoDB.";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://holyarsenic.vercel.app"),
+  metadataBase: new URL(siteUrl),
 
   title: {
     default: "Rohan Kamat | Full Stack Developer",
     template: "%s | Rohan Kamat",
   },
 
-  description:
-    "Next.js, React, TypeScript, Node.js, and modern web development.",
+  description: siteDescription,
 
   keywords: [
     "Rohan Kamat",
+    "holyarsenic",
     "Full Stack Developer",
     "Software Engineer",
     "Next.js Developer",
@@ -56,6 +60,7 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "Rohan Kamat",
+      url: siteUrl,
     },
   ],
 
@@ -67,6 +72,12 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: siteUrl,
+    siteName: "Rohan Kamat",
+    title: "Rohan Kamat | Full Stack Developer",
+    description: siteDescription,
     images: [
       {
         url: "/profile.jpg",
@@ -80,6 +91,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Rohan Kamat | Full Stack Developer",
+    description: siteDescription,
+    creator: "@holyarsenic",
     images: ["/profile.jpg"],
   },
 
@@ -96,6 +109,44 @@ export const metadata: Metadata = {
   },
 };
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      name: "Rohan Kamat",
+      alternateName: "holyarsenic",
+      url: siteUrl,
+      image: `${siteUrl}/profile.jpg`,
+      jobTitle: "Full Stack Developer",
+      description: siteDescription,
+      sameAs: [
+        "https://github.com/holyarsenic",
+        "https://www.linkedin.com/in/rohankt4/",
+        "https://x.com/holyarsenic",
+      ],
+      knowsAbout: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Full-Stack Web Development",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      name: "Rohan Kamat Portfolio",
+      url: siteUrl,
+      author: {
+        "@type": "Person",
+        name: "Rohan Kamat",
+      },
+    },
+  ],
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -108,6 +159,12 @@ export default function RootLayout({
       className={`${archivoBlack.variable} ${bitcount.variable} ${adventPro.variable} antialiased`}
     >
       <body className="min-h-dvh">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
