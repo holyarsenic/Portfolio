@@ -94,7 +94,7 @@ const Intro = () => {
 
         </div>
         <p className="mt-4 w-full text-base md:text-lg leading-relaxed md:leading-8 text-gray-800 dark:text-gray-100 text-justify">
-          What&apos;s good, I&apos;m Rohan, a 2nd-year CS student who spends way
+          Hi, I&apos;m Rohan, a 2nd-year student who spends way
           too much time building things on the web. I work with{" "}
           <span className="text-blue-400 dark:text-blue-300 font-medium">
             React and Next.js
