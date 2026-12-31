@@ -31,7 +31,7 @@ const Navbar = () => {
 
   return (
     <header className="fixed top-0 left-0 z-50 w-full border-y border-black border-dashed dark:border-white/40">
-      <nav className="relative mx-auto flex w-full max-w-4xl items-center justify-between px-4 py-4 backdrop-blur-xs sm:px-6 md:px-8 md:py-2">
+      <nav className="relative mx-auto flex w-full max-w-4xl items-center justify-between px-4 py-2 backdrop-blur-xs sm:px-6 md:px-8">
         <div
           className="pointer-events-none absolute right-2 sm:right-4 md:right-6 top-0 h-full border-l border-dashed border-black dark:border-white/40"
         />
@@ -40,7 +40,7 @@ const Navbar = () => {
         />
 
         <Link href="/" className="group flex items-center gap-2">
-          <div className="relative h-10 w-10 overflow-hidden rounded-xl">
+          <div className="relative h-9 w-9 md:h-10 md:w-10 overflow-hidden rounded-xl">
             <Image
               src={ProfileLite}
               alt="Profile"
